@@ -15,3 +15,7 @@ Welcome to the ngx-easy-table wiki!
 | selectCell          | true false | public selectCell = true;                   |
 | resourceUrl         |            | public resourceUrl = "api/v1/persons.json"; |
 | rows                |            | public rows = 10;                           |
+| columns             | string[]   | public columns: string[] = [];              |
+| columns             | Set(<string>)| public hiddenColumns = new Set(['phone']);  |
+
+  
