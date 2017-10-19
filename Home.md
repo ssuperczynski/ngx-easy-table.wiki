@@ -13,9 +13,10 @@ Welcome to the ngx-easy-table wiki!
 | selectRow           | true false | public selectRow = true;                    |
 | selectCol           | true false | public selectCol = true;                    |
 | selectCell          | true false | public selectCell = true;                   |
-| resourceUrl         |            | public resourceUrl = "api/v1/persons.json"; |
+| resourceUrl         |            | public resourceUrl = "https://www.json-generator.com/api/json/get/ceVvFoDEeq"; |
 | rows                |            | public rows = 10;                           |
 | columns             | string[]   | public columns: string[] = [];              |
-| columns             | Set(<string>)| public hiddenColumns = new Set(['phone']);  |
+| columns             | Set(<string>)| public hiddenColumns = new Set(['phone']); |
+| additionalActions   | true false | public additionalActions = true;            |
 
   
