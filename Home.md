@@ -72,7 +72,7 @@ export class ConfigurationService implements Config {
   public selectRow = true;
   public selectCol = false;
   public selectCell = false;
-  public resourceUrl = 'https://www.json-generator.com/api/json/get/ciRBhHznFK?indent=2';
+  public resourceUrl = 'https://www.json-generator.com/api/json/get/ciRBhHznFK';
   public rows = 10;
   public columns: string[] = [];
   public hiddenColumns = new Set([]);
