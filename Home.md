@@ -48,7 +48,7 @@ import {ConfigurationService} from './configuration.service';
   providers: [ConfigurationService],
 })
 export class AppComponent  {
-  constructor(private configuration: ConfigurationService) {}
+  constructor(public configuration: ConfigurationService) {}
 }
 
 ```
@@ -100,6 +100,7 @@ export class ConfigurationService implements Config {
 | additionalActions   | true false | public additionalActions = true;            |
 
 For advanced customization see:
+
 <a href="https://stackblitz.com/edit/angular-2xhnud?embed=1&file=app/app.component.ts">
 <img width="187" src="https://github.com/gothinkster/realworld/raw/master/media/edit_on_blitz.png?raw=true" style="max-width:100%;">
 </a>
