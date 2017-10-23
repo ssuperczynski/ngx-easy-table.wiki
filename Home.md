@@ -100,7 +100,7 @@ export class ConfigurationService implements Config {
 | columns             | string[]   | public columns: string[] = [];              |
 | columns             | Set(<string>)| public hiddenColumns = new Set(['phone']); |
 | additionalActions   | true false | public additionalActions = true;            |
-| data                | []         | public data = [{'foo': 'bar'}, {'baz': 'boo'}];            |
+| data                | []         | public data = [{'foo': 'bar'}, {'foo': 'baz'}];            |
 | httpHeaders         | Object | public httpHeaders = new HttpHeaders({ 'Authorization': 'Bearer token' });|
 
 For advanced customization see:
