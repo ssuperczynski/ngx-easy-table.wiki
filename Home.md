@@ -73,6 +73,8 @@ export class ConfigurationService implements Config {
   public selectCol = false;
   public selectCell = false;
   public resourceUrl = 'https://www.json-generator.com/api/json/get/ciRBhHznFK';
+  public data = [];
+  public httpHeaders = new HttpHeaders();
   public rows = 10;
   public columns: string[] = [];
   public hiddenColumns = new Set([]);
@@ -98,6 +100,8 @@ export class ConfigurationService implements Config {
 | columns             | string[]   | public columns: string[] = [];              |
 | columns             | Set(<string>)| public hiddenColumns = new Set(['phone']); |
 | additionalActions   | true false | public additionalActions = true;            |
+| data                | []         | public data = [{'foo': 'bar'}, {'baz': 'boo'}];            |
+| httpHeaders         | Object | public httpHeaders = new HttpHeaders({ 'Authorization': 'Bearer token' });|
 
 For advanced customization see:
 
