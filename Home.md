@@ -2,7 +2,7 @@ Welcome to the ngx-easy-table wiki!
 
 For advanced customization see:
 
-<a href="https://stackblitz.com/edit/ngx-easy-table?embed=1&file=app/app.component.ts" target="_blank">
+<a href="https://stackblitz.com/edit/ngx-easy-table?embed=1&file=app/components/basic/basic.component.ts" target="_blank">
 <img width="187" src="https://github.com/gothinkster/realworld/raw/master/media/edit_on_blitz.png?raw=true" style="max-width:100%;">
 </a>
 
