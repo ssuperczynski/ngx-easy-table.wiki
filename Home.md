@@ -88,6 +88,23 @@ export class ConfigurationService implements Config {
 }
 ```
 
+### .angular-cli.json
+```js
+"styles": [
+        "../node_modules/ngx-easy-table/spectre.css",
+        "../node_modules/ngx-easy-table/spectre-icons.css",
+      ],
+```
+or
+
+### src/styles.scss
+
+```css
+@import "~ngx-easy-table/spectre.css";
+@import "~ngx-easy-table/spectre-icons.css";
+```
+
+
 ### Available config settings:
 
 | field               |  options   | example                                     |
