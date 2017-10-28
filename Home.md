@@ -1,5 +1,11 @@
 Welcome to the ngx-easy-table wiki!
 
+For advanced customization see:
+
+<a href="https://stackblitz.com/edit/angular-2xhnud?embed=1&file=app/app.component.ts" target="_blank">
+<img width="187" src="https://github.com/gothinkster/realworld/raw/master/media/edit_on_blitz.png?raw=true" style="max-width:100%;">
+</a>
+
 # Installation
 
 ### app.module.ts
@@ -103,9 +109,5 @@ export class ConfigurationService implements Config {
 | data                | []         | public data = [{'foo': 'bar'}, {'foo': 'baz'}];            |
 | httpHeaders         | Object | public httpHeaders = new HttpHeaders({ 'Authorization': 'Bearer token' });|
 
-For advanced customization see:
 
-<a href="https://stackblitz.com/edit/angular-2xhnud?embed=1&file=app/app.component.ts">
-<img width="187" src="https://github.com/gothinkster/realworld/raw/master/media/edit_on_blitz.png?raw=true" style="max-width:100%;">
-</a>
   
