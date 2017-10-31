@@ -16,3 +16,22 @@ Customise Spectre.css (colors, marings, shadows etc). Then scroll to `Custom pre
 By adding prefix you will use just spectre styles and vice versa. Spectre won't overwrite your app styles.
 
 At the end run `gulp run build` and `gulp run prefix` and add it to you page.
+
+## Custom css styles:
+
+Add custom styles to table:
+- ngx-table__header
+- ngx-table__header-cell
+- ngx-table__header-cell-additional-actions
+- ngx-table__sortHeader
+- ngx-table__body-empty
+- ngx-table__footer
+- ngx-table__global-search
+- ngx-table__header-search
+- ngx-table__table-menu
+- ngx-icon-menu
+- ngx-icon ngx-icon-arrow-up
+- ngx-icon ngx-icon-arrow-down
+- ngx-menu-item
+- ngx-pagination
+- ngx-page-item
