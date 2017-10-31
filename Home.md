@@ -36,7 +36,9 @@ export class AppModule {
 ### app.component.html
 
 ```html
-< ngx-table [configuration]="configuration"
+<ngx-table [configuration]="configuration"
+           [filters]="filters"
+           [sort]="sort"
            (event)="eventEmitted($event)">
 </ngx-table>
 ```
