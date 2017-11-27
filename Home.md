@@ -1,6 +1,4 @@
-Welcome to the ngx-easy-table wiki!
-
-For advanced customization see:
+For detailed customisation see:
 
 https://github.com/ssuperczynski/ngx-easy-table/blob/test-fixes/src/app/app.component.ts
 
