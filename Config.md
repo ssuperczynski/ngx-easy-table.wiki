@@ -11,13 +11,12 @@
 | selectRow           | true false | public selectRow = true;                    |
 | selectCol           | true false | public selectCol = true;                    |
 | selectCell          | true false | public selectCell = true;                   |
-| resourceUrl         | string     | public resourceUrl = "https://www.json-generator.com/api/json/get/ceVvFoDEeq"; |
 | rows                | number     | public rows = 10;                           |
 | columns             | string[]   | public columns: string[] = [];              |
-| columns             | Set(<string>)| public hiddenColumns = new Set(['phone']); |
-| additionalActions   | true false | public additionalActions = true;            |
 | data                | []         | public data = [{'foo': 'bar'}, {'foo': 'baz'}];            |
-| httpHeaders         | Object | public httpHeaders = new HttpHeaders({ 'Authorization': 'Bearer token' });|
+| additionalActions   | true false | public additionalActions = true;            |
+| groupRows           | true false | public groupRows = true;                    |
+| detailsTemplate     | true false | public detailsTemplate = true;              |
 
 Each config is described on:
 <a href="https://stackblitz.com/edit/ngx-easy-table?embed=1&file=app/components/basic/basic.component.ts" target="_blank">
