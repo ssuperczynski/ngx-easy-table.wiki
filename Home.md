@@ -56,7 +56,13 @@ import {ConfigurationService} from './configuration.service';
   providers: [ConfigurationService],
 })
 export class AppComponent  {
-  constructor(public configuration: ConfigurationService) {}
+  configuration;
+  data;
+  columns;
+  constructor() {}
+  ngOnInit() {
+    this.configuration = ConfigService.config;
+  }
 }
 
 ```
@@ -66,27 +72,28 @@ export class AppComponent  {
 
 ```typescript
 import { Injectable } from '@angular/core';
-import { Config } from 'ngx-easy-table/app/model/config';
+import { Config } from './ngx-easy-table/model/config';
 
 @Injectable()
-export class ConfigurationService implements Config {
-  public searchEnabled = false;
-  public orderEnabled = true;
-  public globalSearchEnabled = false;
-  public footerEnabled = false;
-  public paginationEnabled = false;
-  public exportEnabled = false;
-  public clickEvent = true;
-  public selectRow = true;
-  public selectCol = false;
-  public selectCell = false;
-  public resourceUrl = 'https://www.json-generator.com/api/json/get/ciRBhHznFK';
-  public data = [];
-  public httpHeaders = new HttpHeaders();
-  public rows = 10;
-  public columns: string[] = [];
-  public hiddenColumns = new Set([]);
-  public additionalActions = false;
+export class ConfigService {
+  public static config: Config = {
+    searchEnabled: true,
+    headerEnabled: true,
+    orderEnabled: true,
+    globalSearchEnabled: true,
+    paginationEnabled: true,
+    exportEnabled: false,
+    clickEvent: false,
+    selectRow: false,
+    selectCol: false,
+    selectCell: false,
+    rows: 10,
+    additionalActions: false,
+    serverPagination: false,
+    isLoading: false,
+    detailsTemplate: false,
+    groupRows: false
+  };
 }
 ```
 
