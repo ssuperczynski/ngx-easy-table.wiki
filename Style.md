@@ -1,4 +1,4 @@
-Table for basic styles uses awesome Spectre.css - https://picturepan2.github.io/spectre.
+Table for basic styles uses awesome [https://picturepan2.github.io/spectre](Spectre.css)
 Each class has prefix `ngx-` so you can easly customise table to you project.
 If you use angular-cli just add basic styles to the angular-cli.json:
 
@@ -6,7 +6,7 @@ If you use angular-cli just add basic styles to the angular-cli.json:
 "styles": [
   "../node_modules/ngx-easy-table/spectre.css",
   "../node_modules/ngx-easy-table/spectre-icons.css",
-  ],
+],
 ```
 
 If you use Angular without CLI, add above .css files as `@import ""` to your basic style.css file or to <head>.
