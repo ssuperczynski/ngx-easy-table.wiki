@@ -1,6 +1,6 @@
 For detailed customisation see:
 
-https://github.com/ssuperczynski/ngx-easy-table/blob/test-fixes/src/app/app.component.ts
+https://stackblitz.com/edit/ngx-easy-table?file=app%2Fcomponents%2Fbasic%2Fbasic.component.ts
 
 or
 
@@ -59,11 +59,19 @@ import {ConfigurationService} from './configuration.service';
 })
 export class AppComponent  {
   configuration;
-  data;
-  columns;
+  columns = [
+    { key: 'phone', title: 'Phone' },
+    { key: 'age', title: 'Age' },
+    { key: 'company', title: 'Company' },
+    { key: 'name', title: 'Name' },
+    { key: 'isActive', title: 'STATUS' },
+  ];
+
+  data = []
   constructor() {}
   ngOnInit() {
     this.configuration = ConfigService.config;
+    this.data = data;
   }
 }
 
