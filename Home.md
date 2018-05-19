@@ -104,16 +104,17 @@ export class ConfigService {
     paginationRangeEnabled: true,
     collapseAllRows: false,
     checkboxes: false,
+    resizeColumn: true,
+    draggable: true
   };
 }
 ```
 
-### .angular-cli.json
+### angular.json
 ```js
 "styles": [
-        "../node_modules/ngx-easy-table/spectre.css",
-        "../node_modules/ngx-easy-table/spectre-icons.css",
-      ],
+  "../node_modules/ngx-easy-table/spectre.css",
+],
 ```
 or
 
@@ -121,6 +122,5 @@ or
 
 ```css
 @import "~ngx-easy-table/spectre.css";
-@import "~ngx-easy-table/spectre-icons.css";
 ```
   
