@@ -65,7 +65,21 @@ export class AppComponent  {
     { key: 'isActive', title: 'STATUS' },
   ];
 
-  data = []
+  data = [{
+    phone: '+1 (934) 551-2224',
+    age: 20,
+    address: { street: 'North street', number: 12 },
+    company: 'ZILLANET',
+    name: 'Valentine Webb',
+    isActive: false,
+  }, {
+    phone: '+1 (948) 460-3627',
+    age: 31,
+    address: { street: 'South street', number: 12 },
+    company: 'KNOWLYSIS',
+    name: 'Heidi Duncan',
+    isActive: true,
+  }];
   constructor() {}
   ngOnInit() {
     this.configuration = ConfigService.config;
