@@ -105,7 +105,6 @@ export class ConfigService {
     collapseAllRows: false,
     checkboxes: false,
     resizeColumn: true,
-    draggable: true
   };
 }
 ```
