@@ -38,8 +38,7 @@ export class AppModule {
 ```html
 <ngx-table [configuration]="configuration"
            [data]="data"
-           [columns]="columns"
-           (event)="eventEmitted($event)">
+           [columns]="columns">
 </ngx-table>
 ```
 
@@ -119,6 +118,15 @@ export class ConfigService {
     collapseAllRows: false,
     checkboxes: false,
     resizeColumn: true,
+    fixedColumnWidth: false,
+    horizontalScroll: false,
+    pinnedCol: false,
+    tableLayout: {
+      style: 'normal',
+      border: true,
+      hover: true,
+      striped: false,
+    }
   };
 }
 ```
