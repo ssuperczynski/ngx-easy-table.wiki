@@ -120,9 +120,9 @@ export class ConfigService {
     resizeColumn: true,
     fixedColumnWidth: false,
     horizontalScroll: false,
-    pinnedCol: false,
     tableLayout: {
       style: 'normal',
+      theme: 'normal',
       border: true,
       hover: true,
       striped: false,
