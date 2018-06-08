@@ -121,8 +121,8 @@ export class ConfigService {
     fixedColumnWidth: false,
     horizontalScroll: false,
     tableLayout: {
-      style: 'normal',
-      theme: 'normal',
+      style: 'normal', // or big or tiny
+      theme: 'normal', // or dark
       border: true,
       hover: true,
       striped: false,
