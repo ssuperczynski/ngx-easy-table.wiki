@@ -1,6 +1,6 @@
 For detailed customisation see:
 
-https://stackblitz.com/edit/ngx-easy-table?file=app%2Fcomponents%2Fbasic%2Fbasic.component.ts
+[HERE](https://stackblitz.com/edit/ngx-easy-table?file=app%2Fcomponents%2Fbasic%2Fbasic.component.ts)
 
 <a href="https://stackblitz.com/edit/ngx-easy-table?embed=1&file=app/components/basic/basic.component.ts" target="_blank">
 <img width="187" src="https://github.com/gothinkster/realworld/raw/master/media/edit_on_blitz.png?raw=true" style="max-width:100%;">
