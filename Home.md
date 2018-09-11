@@ -101,6 +101,7 @@ export class ConfigService {
     searchEnabled: true,
     headerEnabled: true,
     orderEnabled: true,
+    orderEventOnly: false,
     globalSearchEnabled: true,
     paginationEnabled: true,
     exportEnabled: false,
@@ -120,6 +121,11 @@ export class ConfigService {
     resizeColumn: true,
     fixedColumnWidth: false,
     horizontalScroll: false,
+    draggable: false,
+    logger: false,
+    showDetailsArrow: false,
+    showContextMenu: false,
+    persistState: false,
     tableLayout: {
       style: 'normal', // or big or tiny
       theme: 'normal', // or dark
@@ -142,6 +148,6 @@ or
 ### src/styles.scss
 
 ```css
-@import "~ngx-easy-table/spectre.css";
+@import "~ngx-easy-table/style.scss";
 ```
   
