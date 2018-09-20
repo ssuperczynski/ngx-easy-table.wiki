@@ -140,7 +140,7 @@ export class ConfigService {
 ### angular.json
 ```js
 "styles": [
-  "../node_modules/ngx-easy-table/spectre.css",
+  "../node_modules/ngx-easy-table/style.css",
 ],
 ```
 or
