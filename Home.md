@@ -1,10 +1,6 @@
 For detailed customisation see:
 
-[HERE](https://stackblitz.com/edit/ngx-easy-table?file=app%2Fcomponents%2Fbasic%2Fbasic.component.ts)
-
-<a href="https://stackblitz.com/edit/ngx-easy-table?embed=1&file=app/components/basic/basic.component.ts" target="_blank">
-<img width="187" src="https://github.com/gothinkster/realworld/raw/master/media/edit_on_blitz.png?raw=true" style="max-width:100%;">
-</a>
+[HERE](https://github.com/ssuperczynski/ngx-easy-table/tree/master/src/app/demo)
 
 # Installation
 
@@ -126,6 +122,7 @@ export class ConfigService {
     showDetailsArrow: false,
     showContextMenu: false,
     persistState: false,
+    paginationMaxSize: 5,
     tableLayout: {
       style: 'normal', // or big or tiny
       theme: 'normal', // or dark
