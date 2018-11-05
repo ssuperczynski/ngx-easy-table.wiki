@@ -1,6 +1,6 @@
 For more examples see:
 
-[HERE](https://github.com/ssuperczynski/ngx-easy-table/tree/master/src/app/demo)
+[HERE](https://ngx-easy-table.eu)
 
 # Installation
 
