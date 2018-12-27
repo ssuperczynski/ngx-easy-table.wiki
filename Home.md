@@ -124,9 +124,9 @@ export class ConfigService {
     persistState: false,
     paginationMaxSize: 5,
     tableLayout: {
-      style: 'normal', // or big or tiny
-      theme: 'normal', // or dark
-      border: true,
+      style: STYLE.NORMAL, // or STYLE.BIG or STYLE.TINY
+      theme: THEME.LIGHT, // or THEME.DARK
+      borderless: true,
       hover: true,
       striped: false,
     }
